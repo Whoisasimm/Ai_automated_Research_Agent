@@ -1,0 +1,18 @@
+# Core AI Agent Framework
+agno>=0.1.0
+
+# OpenAI Integration
+openai>=1.0.0
+
+# Web Search and Content Extraction
+duckduckgo-search>=4.0.0
+newspaper4k>=0.9.0
+lxml-html-clean>=0.1.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Additional utilities (automatically installed as dependencies)
+# requests
+# beautifulsoup4
+# sqlalchemy
